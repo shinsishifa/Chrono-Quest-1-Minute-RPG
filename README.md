@@ -7,3 +7,5 @@
 * **Procedural Floor Generation:** Randomly places walls, monsters, potions, chests, and stairs.
 * **RPG Progression System:** Features leveling up, health bars, combat stats, and a dynamic real-time event log.
 * **Cross-Platform:** Controls via desktop keyboard (`Arrow Keys` / `WASD`) or mobile touch swipes.
+
+* to see : `https://shinsishifa.github.io/Chrono-Quest-1-Minute-RPG/`
